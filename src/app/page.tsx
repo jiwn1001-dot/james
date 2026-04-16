@@ -90,6 +90,11 @@ export default function Home() {
     setResult(null);
   };
 
+  const selectDiary = (entry: DiaryEntry) => {
+    setContent(entry.diary);
+    setShowModal(false);
+  };
+
   const fetchList = async () => {
     setLoading(true);
     try {
